@@ -1,0 +1,4 @@
+<!DOCTYPE html><html xmlns:th="http://www.thymeleaf.org"><head><title>Login | CampusConnect</title><link rel="stylesheet" th:href="@{/css/style.css}"></head><body class="auth"><main class="auth-card"><div class="logo">CC</div><h1>CampusConnect</h1><p class="muted">Campus Placement Management System</p>
+<div class="notice" th:if="${param.registered}">Registration successful. Please sign in.</div><div class="notice" th:if="${param.error}">Invalid email or password.</div><div class="notice" th:if="${param.logout}">You have been logged out.</div>
+<form th:action="@{/login}" method="post"><label>Email</label><input name="username" type="email" placeholder="you@example.com" required><label>Password</label><input name="password" type="password" placeholder="Password" required><button class="primary full">Sign in</button></form>
+<p>New student? <a href="/register">Create an account</a></p><small>Demo: admin@campus.com / Admin@123</small></main></body></html>
